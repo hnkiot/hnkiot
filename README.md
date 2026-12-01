@@ -36,12 +36,20 @@ schematic.
 
 Working with clients across South Africa and internationally, in English and French.
 
-## Pinned
+## Products and projects
 
-**[hnkiot-website](https://github.com/hnkiot/hnkiot-website)**
-The source for [hnkiot.com](https://hnkiot.com): a React and Vite single-page site on Cloudflare
-Pages, with a scroll-reactive services grid, a per-service detail view, and a Formspree-backed
-contact form.
+| Project | What it is |
+|---|---|
+| [AcademicGen](https://www.academicgen.com) | AI academic writing platform: theses, reports, grammar, citations and AI checks, with Android, Windows and Linux apps |
+| [EnergyLens](https://energylens.pages.dev) | IoT electricity submetering for residences and rentals: live 3-phase metering and AI insights |
+| [Ion4 Smart Crossing](https://ion4.hnkiot.com) | A safer rail and road crossing for the Adam Tas Corridor, Stellenbosch, with live data |
+| [HNK Stories](https://stories.hnkiot.com) | Short animated kindness and true-to-life stories, a new one every day |
+| [Cape Town Planner](https://capetown.hnkiot.com) | Trip planning for Cape Town: attractions, stays, events, transport and an AI travel assistant |
+| [HNK Mathematics Lab](https://matheng.hnkiot.com) | Engineering Mathematics study guides, graph plotting and worked solutions |
+| [HNK Physics Lab](https://hnk-learning-lab.pages.dev) | Physics and optoelectronics pages, quizzes and flashcards |
+| [hnkiot.com](https://hnkiot.com) ([source](https://github.com/hnkiot/hnkiot-website)) | The company site: React and Vite on Cloudflare Pages |
+
+Every project starts with a free consultation: [hnkiot.com](https://hnkiot.com) or [WhatsApp](https://wa.me/27614719400).
 
 ## Find us
 
