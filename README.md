@@ -44,10 +44,21 @@ Working with clients across South Africa and internationally, in English and Fre
 | [EnergyLens](https://energylens.pages.dev) | IoT electricity submetering for residences and rentals: live 3-phase metering and AI insights |
 | [Ion4 Smart Crossing](https://ion4.hnkiot.com) | A safer rail and road crossing for the Adam Tas Corridor, Stellenbosch, with live data |
 | [HNK Stories](https://stories.hnkiot.com) | Short animated kindness and true-to-life stories, a new one every day |
-| [Cape Town Planner](https://capetown.hnkiot.com) | Trip planning for Cape Town: attractions, stays, events, transport and an AI travel assistant |
+| [Cape Town Planner](https://capetownplanner.com) | Trip planning for Cape Town: attractions, stays, events, transport and an AI travel assistant |
 | [HNK Mathematics Lab](https://matheng.hnkiot.com) | Engineering Mathematics study guides, graph plotting and worked solutions |
 | [HNK Physics Lab](https://hnk-learning-lab.pages.dev) | Physics and optoelectronics pages, quizzes and flashcards |
 | [hnkiot.com](https://hnkiot.com) ([source](https://github.com/hnkiot/hnkiot-website)) | The company site: React and Vite on Cloudflare Pages |
+
+## Latest HNK Stories
+
+A new animated story every day, free to watch. All 180 stories are on [stories.hnkiot.com](https://stories.hnkiot.com), with the full list in [hnk-stories](https://github.com/hnkiot/hnk-stories).
+
+- [A Shop Owner Let a Poor Boy Buy Bread on Credit for Years... 20 Years Later He Came Back With the Book](https://stories.hnkiot.com/watch/credit-book/)
+- [A Petrol Attendant Let a Boy Study Under His Lights... 15 Years Later He Came Back](https://stories.hnkiot.com/watch/petrol-light/)
+- [A Taxi Marshal Helped a Blind Man Every Morning for 6 Years... Then a Lawyer Came Looking for Him](https://stories.hnkiot.com/watch/rank-marshal/)
+- [A Café Owner Saw a Girl Studying in the Cold on His Free Wi-Fi... What He Did Changed Her Life](https://stories.hnkiot.com/watch/wifi-bench/)
+- [Nobody Would Play Chess With the Homeless Man in the Park... Except One Boy](https://stories.hnkiot.com/watch/park-chess/)
+- [Mom Had One Rule: Never Turn Off the Porch Light... After She Died, I Found Out Why](https://stories.hnkiot.com/watch/porch-light/)
 
 Every project starts with a free consultation: [hnkiot.com](https://hnkiot.com) or [WhatsApp](https://wa.me/27614719400).
 
