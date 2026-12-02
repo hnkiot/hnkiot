@@ -78,6 +78,7 @@ Every project starts with a free consultation: [hnkiot.com](https://hnkiot.com) 
 | TikTok | [@hnkiot](https://www.tiktok.com/@hnkiot) |
 | Pinterest | [HNKIoTSolutions](https://www.pinterest.com/HNKIoTSolutions) |
 | Threads | [@hnkiotsolutions](https://www.threads.com/@hnkiotsolutions) |
+| Discord | [HNK IoT Solutions & Stories](https://discord.gg/WJFJBuxj3) |
 | Bluesky | [@hnkiot.bsky.social](https://bsky.app/profile/hnkiot.bsky.social) |
 | Tumblr | [hnkiotsolutions](https://hnkiotsolutions.tumblr.com) |
 | Medium | [@hnkiot](https://medium.com/@hnkiot) |
